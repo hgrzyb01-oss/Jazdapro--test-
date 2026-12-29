@@ -1,0 +1,14 @@
+{
+  "name": "jazdapro-pilot",
+  "version": "2.0.0-dev.15",
+  "private": true,
+  "scripts": {
+    "format": "prettier --write index.html styles.css app.js questions.json sw.js firebase-client.mjs firebase-config.js manifest.json scripts/*.mjs scripts/*.cjs",
+    "test": "node scripts/test-logic.mjs && node scripts/test-sw.cjs",
+    "test:browser": "node scripts/test-audit.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "prettier": "3.6.2"
+  }
+}
